@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+    <!-- Barcode bars pattern -->
+    <item android:left="10dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="15dp" android:width="3dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="21dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="25dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="30dp" android:width="4dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="37dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="41dp" android:width="3dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="47dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="52dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="56dp" android:width="5dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="64dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="69dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="73dp" android:width="3dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="79dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="84dp" android:width="4dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="91dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="95dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="100dp" android:width="3dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="106dp" android:width="1dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+    <item android:left="110dp" android:width="2dp" android:top="10dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/text_primary" />
+        </shape>
+    </item>
+</layer-list>
+
